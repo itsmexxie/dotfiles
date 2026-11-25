@@ -47,7 +47,9 @@ bindkey "^[[1;5D" backward-word
 # Aliases
 alias ac="arduino-cli"
 alias c="clear"
+alias h="helix"
 alias ls="ls --color"
+alisa m="micro"
 alias nnn="NNN_FIFO='/tmp/nnn.fifo' NNN_PLUG='p:preview-tui;r:qpdfrotate' nnn -P p"
 alias phpdoc="docker run --rm -v $(pwd):/data phpdoc/phpdoc:3"
 alias ssh="kitten ssh"
@@ -55,5 +57,4 @@ alias s="kitten ssh"
 alias xcd='cd "$(xplr --print-pwd-as-result)"'
 alias phpdoc="docker run --rm -v ${PWD}:/data phpdoc/phpdoc:3"
 
-# .local/bin
-export PATH="$PATH:/home/itsmexxie/.local/bin"
+source ~/.local/bin/env
