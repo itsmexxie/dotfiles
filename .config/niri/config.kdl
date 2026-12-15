@@ -5,6 +5,8 @@ include "binds.kdl"
 include "windows.kdl"
 include "startup.kdl"
 
+prefer-no-csd
+
 debug {
     honor-xdg-activation-with-invalid-serial
 }
