@@ -52,8 +52,6 @@ alias ls="ls --color"
 alias m="micro"
 alias nnn="NNN_FIFO='/tmp/nnn.fifo' NNN_PLUG='p:preview-tui;r:qpdfrotate' nnn -P p"
 alias phpdoc="docker run --rm -v $(pwd):/data phpdoc/phpdoc:3"
-alias ssh="kitten ssh"
-alias s="kitten ssh"
 alias xcd='cd "$(xplr --print-pwd-as-result)"'
 alias phpdoc="docker run --rm -v ${PWD}:/data phpdoc/phpdoc:3"
 
